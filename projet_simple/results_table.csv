@@ -1,4 +1,0 @@
-system,aggregate,filter_count,lookup,multi_hop,text_rag,all,llm calls
-llm_alone,25.0,0.0,62.5,12.5,37.5,27.5,1.0
-rag,12.5,15.6,12.5,12.5,100.0,30.6,1.0
-react,87.5,100.0,100.0,50.0,75.0,82.5,5.2
