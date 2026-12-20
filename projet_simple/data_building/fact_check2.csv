@@ -1,0 +1,31 @@
+id,name,field,db_value,verdict,page_value,comment
+D281,KD2G Firefly,mtow_kg,145,MATCH,320 lb (145 kg) max takeoff weight,Infobox gives 145 kg
+D333,Cadet / PQ-8,year,1939,MATCH,First flew 2 Dec 1939 (infobox 1939),Page has no PQ-8 specs; value is for Culver Cadet
+D288,TDR,mtow_kg,2676,MATCH,"Gross weight 5,900 lb (2,676 kg)","Page labels gross weight, not max takeoff weight; closest field"
+D281,KD2G Firefly,year,1946,MATCH,First flying as XKD2G-1 prototype during 1946,First flight
+D307,Centurion,year,1998,MATCH,"First flight November 10, 1998",
+D345,Inspire悟,mtow_kg,4.31,MATCH,Max takeoff weight 4.310 kg (10 lb),"Literal value matches, but spec block is for Inspire 3 and row name variant is unclear"
+D159,HESA Ababil,mtow_kg,83,MATCH,Max takeoff weight 83 kg,
+D157,RQ-2 Pioneer,range_km,185,MATCH,Range 185 km (100 nmi),
+D309,Hyper III,ceiling_m,3660,MATCH,"Service ceiling 12,000 ft (3,660 m)",
+D293,Aequare,year,1975,MATCH,First flight 1975 (mid-1975),
+D364,Netra,year,2010,MATCH,First flight 3 July 2010,
+D356,UAV,endurance_h,35,MATCH,Endurance 35 hours (Shenyang WZ-9 page),Row name is generic 'UAV'; value matches WZ-9 page
+D158,Hermes 90,year,2009,MATCH,First flight September 2009; introduction 2009,
+D116,Pegaz,endurance_h,6.0,MISMATCH,Endurance 6 to 10 hours,Range truncated to lower bound; parser likely took first number of a range
+D279,MQM-42 Redhead/Roadrunner,year,1961,MATCH,First flight 1961,
+D211,Tsaigumi,year,2018,MATCH,Introduction 16 Feb 2018 (infobox); body says 15 Feb 2018,"No first flight on page, so introduction used; one-day source conflict"
+D140,SkyEye,mtow_kg,570,MATCH,"Gross weight 1,250 lb (570 kg)",Gross weight used as MTOW
+D114,NCSIST Teng Yun,country,Taiwan,MATCH,Manufacturer is NCSIST of Taiwan (text),No infobox country field; not a units field
+D322,RQ-15 Neptune,max_speed_kmh,160,MATCH,Max speed 100 mph (160 km/h),
+D390,IAI Green Dragon,country,Israel,MATCH,National origin Israel,
+D365,Nishant,endurance_h,4.5,MATCH,Endurance 4.5 hours,
+D089,Vindicator II,ceiling_m,914,MATCH,"Service ceiling 910 m (3,000 ft)","3,000 ft = 914 m; rounding"
+D347,Matrice经纬,country,China,MATCH,National origin China,
+D257,Model 324 Scarab,ceiling_m,16100,NOT_FOUND,not in page,Page gives no ceiling; source of 16100 unknown
+D281,KD2G Firefly,max_speed_kmh,389,MATCH,"Max speed 390 km/h (240 mph, 210 kn)","Within rounding; 389 equals 210 kn converted (388.9), so row likely used knots. Page's mph figure would give about 386 km/h"
+D373,Fi 157,year,1937,MATCH,First flight 1937,
+D419,Vanilla Unmanned UAV,max_speed_kmh,130,MATCH,Max speed 70 kn (130 km/h),
+D357,Sagitta,year,2017,MATCH,First flight 5 July 2017,
+D371,Harfang,ceiling_m,7620,MATCH,"Service ceiling 7,620 m (25,000 ft)",
+D145,A160 Hummingbird YMQ-18,ceiling_m,6100,MISMATCH,"Service ceiling 20,000-30,000 ft (6,100-9,150 m)",Range truncated to lower bound; parser likely took first number of a range

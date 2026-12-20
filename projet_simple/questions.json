@@ -1,0 +1,338 @@
+[
+ {
+  "id": "q01",
+  "question": "What is the maximum speed of the MQ-9A Reaper, in km/h?",
+  "type": "numeric",
+  "answer": 482.0,
+  "tolerance": 0.02,
+  "categorie": "lookup"
+ },
+ {
+  "id": "q02",
+  "question": "How many hours can the Aksungur stay in the air?",
+  "type": "numeric",
+  "answer": 50.0,
+  "tolerance": 0.02,
+  "categorie": "lookup"
+ },
+ {
+  "id": "q03",
+  "question": "What is the service ceiling of the RQ-4 Global Hawk in metres?",
+  "type": "numeric",
+  "answer": 18000.0,
+  "tolerance": 0.02,
+  "categorie": "lookup"
+ },
+ {
+  "id": "q04",
+  "question": "What is the maximum take-off weight of the Eurodrone, in kg?",
+  "type": "numeric",
+  "answer": 13000.0,
+  "tolerance": 0.02,
+  "categorie": "lookup"
+ },
+ {
+  "id": "q05",
+  "question": "How far can the Switchblade 600 go, in km?",
+  "type": "numeric",
+  "answer": 40.0,
+  "tolerance": 0.02,
+  "categorie": "lookup"
+ },
+ {
+  "id": "q06",
+  "question": "Which country does the Hermes 900 come from?",
+  "type": "name",
+  "answer": "Israel",
+  "tolerance": 0,
+  "categorie": "lookup"
+ },
+ {
+  "id": "q07",
+  "question": "What payload can the Bayraktar Akinci carry, in kg?",
+  "type": "numeric",
+  "answer": 1500.0,
+  "tolerance": 0.02,
+  "categorie": "lookup"
+ },
+ {
+  "id": "q08",
+  "question": "What type of propulsion does the DJI Mini 4 Pro use?",
+  "type": "name",
+  "answer": "electric",
+  "tolerance": 0,
+  "categorie": "lookup"
+ },
+ {
+  "id": "q09",
+  "question": "How many armed drones from Turkey are in the database?",
+  "type": "numeric",
+  "answer": 7,
+  "tolerance": 0.02,
+  "categorie": "filter_count"
+ },
+ {
+  "id": "q10",
+  "question": "Which civilian drones weigh under 2 kg at take-off?",
+  "type": "list",
+  "answer": [
+   "Phantom 4 Pro V2.0",
+   "Mavic 3 Enterprise",
+   "Mini 4 Pro",
+   "Antigravity A1"
+  ],
+  "tolerance": 0,
+  "categorie": "filter_count"
+ },
+ {
+  "id": "q11",
+  "question": "How many drones can fly for more than 35 hours?",
+  "type": "numeric",
+  "answer": 13,
+  "tolerance": 0.02,
+  "categorie": "filter_count"
+ },
+ {
+  "id": "q12",
+  "question": "How many drones in the database have satellite communication (SATCOM)?",
+  "type": "numeric",
+  "answer": 7,
+  "tolerance": 0.02,
+  "categorie": "filter_count"
+ },
+ {
+  "id": "q13",
+  "question": "How many drones are electric-powered?",
+  "type": "numeric",
+  "answer": 30,
+  "tolerance": 0.02,
+  "categorie": "filter_count"
+ },
+ {
+  "id": "q14",
+  "question": "Which Turkish drones are jet-powered?",
+  "type": "list",
+  "answer": [
+   "Bayraktar Kizilelma",
+   "TAI Anka-3"
+  ],
+  "tolerance": 0,
+  "categorie": "filter_count"
+ },
+ {
+  "id": "q15",
+  "question": "How many Chinese military drones are listed?",
+  "type": "numeric",
+  "answer": 17,
+  "tolerance": 0.02,
+  "categorie": "filter_count"
+ },
+ {
+  "id": "q16",
+  "question": "How many drones have a take-off weight above 5,000 kg?",
+  "type": "numeric",
+  "answer": 24,
+  "tolerance": 0.02,
+  "categorie": "filter_count"
+ },
+ {
+  "id": "q17",
+  "question": "What is the mean endurance, in hours, of the MALE combat drones?",
+  "type": "numeric",
+  "answer": 30.182,
+  "tolerance": 0.05,
+  "categorie": "aggregate"
+ },
+ {
+  "id": "q18",
+  "question": "On average, how fast are the jet-powered drones (km/h)?",
+  "type": "numeric",
+  "answer": 787.25,
+  "tolerance": 0.05,
+  "categorie": "aggregate"
+ },
+ {
+  "id": "q19",
+  "question": "What is the average ceiling of the Chinese drones, in metres?",
+  "type": "numeric",
+  "answer": 7417.6,
+  "tolerance": 0.05,
+  "categorie": "aggregate"
+ },
+ {
+  "id": "q20",
+  "question": "Which Israeli drone has the longest range?",
+  "type": "name",
+  "answer": "Heron TP",
+  "tolerance": 0,
+  "categorie": "aggregate"
+ },
+ {
+  "id": "q21",
+  "question": "Which three drones fly the highest?",
+  "type": "list",
+  "answer": [
+   "AQM-60 Kingfisher",
+   "AQM-37 Jayhawk",
+   "D-21"
+  ],
+  "tolerance": 0,
+  "categorie": "aggregate"
+ },
+ {
+  "id": "q22",
+  "question": "Which drone is the heaviest of the whole database?",
+  "type": "name",
+  "answer": "Yastreb",
+  "tolerance": 0,
+  "categorie": "aggregate"
+ },
+ {
+  "id": "q23",
+  "question": "Give me the top 3 drones by endurance.",
+  "type": "list",
+  "answer": [
+   "Vanilla Unmanned UAV",
+   "Condor",
+   "Aurora Orion"
+  ],
+  "tolerance": 0,
+  "categorie": "aggregate"
+ },
+ {
+  "id": "q24",
+  "question": "What is the mean payload of the Turkish drones, in kg?",
+  "type": "numeric",
+  "answer": 755.0,
+  "tolerance": 0.05,
+  "categorie": "aggregate"
+ },
+ {
+  "id": "q25",
+  "question": "By how many kilometres does the Akinci out-range the TB2?",
+  "type": "numeric",
+  "answer": 7200.0,
+  "tolerance": 0.02,
+  "categorie": "multi_hop"
+ },
+ {
+  "id": "q26",
+  "question": "What fraction of its take-off weight can the Akinci carry as payload?",
+  "type": "numeric",
+  "answer": 0.25,
+  "tolerance": 0.02,
+  "categorie": "multi_hop"
+ },
+ {
+  "id": "q27",
+  "question": "How many hours longer than the TB2 can the Aksungur stay airborne?",
+  "type": "numeric",
+  "answer": 30.0,
+  "tolerance": 0.02,
+  "categorie": "multi_hop"
+ },
+ {
+  "id": "q28",
+  "question": "How many times faster is the MQ-9A Reaper than the Switchblade 600?",
+  "type": "numeric",
+  "answer": 2.605,
+  "tolerance": 0.02,
+  "categorie": "multi_hop"
+ },
+ {
+  "id": "q29",
+  "question": "How much heavier (in kg) is the RQ-4 Global Hawk than the MQ-9A Reaper?",
+  "type": "numeric",
+  "answer": 9868.0,
+  "tolerance": 0.02,
+  "categorie": "multi_hop"
+ },
+ {
+  "id": "q30",
+  "question": "How many times higher can the Global Hawk fly compared with the TB2?",
+  "type": "numeric",
+  "answer": 2.362,
+  "tolerance": 0.02,
+  "categorie": "multi_hop"
+ },
+ {
+  "id": "q31",
+  "question": "How many kilometres of extra range does the MQ-9A Reaper have compared with the Wing Loong II?",
+  "type": "numeric",
+  "answer": 900.0,
+  "tolerance": 0.02,
+  "categorie": "multi_hop"
+ },
+ {
+  "id": "q32",
+  "question": "Between the TB2, the Anka-S and the Aksungur, which one has the best payload-to-weight ratio?",
+  "type": "name",
+  "answer": "Aksungur",
+  "tolerance": 0,
+  "categorie": "multi_hop"
+ },
+ {
+  "id": "q33",
+  "question": "Which drone is produced in Russia under the name Geran-2?",
+  "type": "name",
+  "answer": "Shahed 136",
+  "tolerance": 0,
+  "categorie": "text_rag"
+ },
+ {
+  "id": "q34",
+  "question": "Which drone uses AI for target identification?",
+  "type": "name",
+  "answer": "Kargu",
+  "tolerance": 0,
+  "categorie": "text_rag"
+ },
+ {
+  "id": "q35",
+  "question": "Which Turkish combat drone is designed to operate from a ship?",
+  "type": "name",
+  "answer": "Bayraktar TB3",
+  "tolerance": 0,
+  "categorie": "text_rag"
+ },
+ {
+  "id": "q36",
+  "question": "Which loitering munition has a 16 kg warhead and was developed from the Harpy?",
+  "type": "name",
+  "answer": "Harop",
+  "tolerance": 0,
+  "categorie": "text_rag"
+ },
+ {
+  "id": "q37",
+  "question": "Up to how many Hellfire missiles can the Reaper carry?",
+  "type": "numeric",
+  "answer": 8.0,
+  "tolerance": 0.02,
+  "categorie": "text_rag"
+ },
+ {
+  "id": "q38",
+  "question": "Roughly how much does a Lancet cost for export, in US dollars?",
+  "type": "numeric",
+  "answer": 37000.0,
+  "tolerance": 0.02,
+  "categorie": "text_rag"
+ },
+ {
+  "id": "q39",
+  "question": "Which Ukrainian strike drone has no verified range in the database, although 600 to 1,000 km is reported?",
+  "type": "name",
+  "answer": "Bober",
+  "tolerance": 0,
+  "categorie": "text_rag"
+ },
+ {
+  "id": "q40",
+  "question": "Which Indian drone has an 8 h endurance figure that comes from a prototype flight and not from a spec?",
+  "type": "name",
+  "answer": "TAPAS",
+  "tolerance": 0,
+  "categorie": "text_rag"
+ }
+]

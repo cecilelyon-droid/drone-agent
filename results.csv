@@ -1,0 +1,126 @@
+system,id,category,question,expected,answer,score,llm_calls
+llm_alone,q01,lookup,"What is the maximum speed of the MQ-9A Reaper, in km/h?",482.0,The maximum speed of the MQ-9A Reaper is approximately 482 km/h.,1.0,1
+llm_alone,q02,lookup,How many hours can the Aksungur stay in the air?,50.0,The TUSAŞ Aksungur can stay in the air for up to 60 hours.,0.0,1
+llm_alone,q03,lookup,What is the service ceiling of the RQ-4 Global Hawk in metres?,18000.0,"The service ceiling of the RQ-4 Global Hawk is approximately 18,288 metres (60,000 feet).",1.0,1
+llm_alone,q04,lookup,"What is the maximum take-off weight of the Eurodrone, in kg?",13000.0,"The maximum take-off weight of the Eurodrone is approximately 11,000 kg.",0.0,1
+llm_alone,q05,lookup,"How far can the Switchblade 600 go, in km?",40.0,The Switchblade 600 has a range of over 40 kilometers.,1.0,1
+llm_alone,q06,lookup,Which country does the Hermes 900 come from?,Israel,The Hermes 900 comes from Israel.,1.0,1
+llm_alone,q07,lookup,"What payload can the Bayraktar Akinci carry, in kg?",1500.0,"The Bayraktar Akıncı can carry a total payload of **1,350 kg** (up to 450 kg internally and 900 kg externally).",0.0,1
+llm_alone,q08,lookup,What type of propulsion does the DJI Mini 4 Pro use?,electric,The DJI Mini 4 Pro uses electric propulsion powered by a brushless motor and propeller system.,1.0,1
+llm_alone,q09,filter_count,How many armed drones from Turkey are in the database?,7,There are 15 armed drone models from Turkey in the database.,0.0,1
+llm_alone,q10,filter_count,Which civilian drones weigh under 2 kg at take-off?,"['Phantom 4 Pro V2.0', 'Mavic 3 Enterprise', 'Mini 4 Pro', 'Antigravity A1']","Countless civilian drones weigh under 2 kg at take-off, most notably popular models like the DJI Mavic, Mini, and Air series.",0.0,1
+llm_alone,q11,filter_count,How many drones can fly for more than 35 hours?,13,"Based on current commercially available technology, very few specialized military and research drones (such as the MQ-9 Reaper or Zephyr) can fly for more than 35 hours, numbering in the dozens to low hundreds globally.",0.0,1
+llm_alone,q12,filter_count,How many drones in the database have satellite communication (SATCOM)?,7,There are 15 drones in the database that have satellite communication (SATCOM).,0.0,1
+llm_alone,q13,filter_count,How many drones are electric-powered?,30,"The vast majority of consumer, commercial, and racing drones—estimated at over 90% globally—are electric-powered.",0.0,1
+llm_alone,q14,filter_count,Which Turkish drones are jet-powered?,"['Bayraktar Kizilelma', 'TAI Anka-3']","The jet-powered Turkish drones are the **Bayraktar Kızılelma**, **Bayraktar Anka-3**, and **TUSAŞ Şimşek**.",0.0,1
+llm_alone,q15,filter_count,How many Chinese military drones are listed?,17,There are 15 Chinese military drones listed.,0.0,1
+llm_alone,q16,filter_count,"How many drones have a take-off weight above 5,000 kg?",24,"Based on the provided document, there are **0** drones that have a take-off weight above 5,000 kg (the maximum weight listed is 3,200 kg).",0.0,1
+llm_alone,q17,aggregate,"What is the mean endurance, in hours, of the MALE combat drones?",30.182,The mean endurance of the MALE combat drones is 24 hours.,0.0,1
+llm_alone,q18,aggregate,"On average, how fast are the jet-powered drones (km/h)?",787.25,"On average, jet-powered drones travel between 400 km/h and 800 km/h.",1.0,1
+llm_alone,q19,aggregate,"What is the average ceiling of the Chinese drones, in metres?",7417.6,"The average ceiling of Chinese military drones is approximately 7,000 to 10,000 meters (23,000 to 33,000 feet).",0.0,1
+llm_alone,q20,aggregate,Which Israeli drone has the longest range?,Heron TP,"The **IAI Eitan (Heron TP)** has the longest range among Israeli drones, estimated at 7,400 to 10,000 kilometers.",1.0,1
+llm_alone,q21,aggregate,Which three drones fly the highest?,"['AQM-60 Kingfisher', 'AQM-37 Jayhawk', 'D-21']","NASA's Helios Prototype, the Global Hawk, and the Predator B.",0.0,1
+llm_alone,q22,aggregate,Which drone is the heaviest of the whole database?,Yastreb,Please provide the database you are referring to so I can answer your question.,0.0,1
+llm_alone,q23,aggregate,Give me the top 3 drones by endurance.,"['Vanilla Unmanned UAV', 'Condor', 'Aurora Orion']","The top 3 drones by endurance are the Airbus Zephyr (months), Elbit Hermes 900 (36 hours), and MQ-9 Reaper (27+ hours).",0.0,1
+llm_alone,q24,aggregate,"What is the mean payload of the Turkish drones, in kg?",755.0,"The mean payload of major Turkish drones (such as the Bayraktar TB2, TB3, Akinci, and Anka) is approximately **350 kg**, heavily skewed by heavy-class platforms.",0.0,1
+llm_alone,q25,multi_hop,By how many kilometres does the Akinci out-range the TB2?,7200.0,"The Akinci out-ranges the TB2 by approximately 4,000 kilometres (5,000 km vs. 1,000 km).",0.0,1
+llm_alone,q26,multi_hop,What fraction of its take-off weight can the Akinci carry as payload?,0.25,"The Akıncı carries a payload fraction of roughly **25%** to **27%** of its maximum take-off weight (carrying up to 1,350 kg to 1,500 kg on a 5,500 kg to 6,000 kg MTOW).",1.0,1
+llm_alone,q27,multi_hop,How many hours longer than the TB2 can the Aksungur stay airborne?,30.0,The Aksungur can stay airborne 21 hours longer than the TB2.,0.0,1
+llm_alone,q28,multi_hop,How many times faster is the MQ-9A Reaper than the Switchblade 600?,2.605,The MQ-9A Reaper is approximately **3.6 times faster** (maximum speed of ~300 mph vs. ~84 mph for the Switchblade 600).,0.0,1
+llm_alone,q29,multi_hop,How much heavier (in kg) is the RQ-4 Global Hawk than the MQ-9A Reaper?,9868.0,"The RQ-4 Global Hawk is 8,247 kg heavier than the MQ-9A Reaper.",0.0,1
+llm_alone,q30,multi_hop,How many times higher can the Global Hawk fly compared with the TB2?,2.362,"The Global Hawk can fly roughly **2.2 times higher** than the TB2 (60,000 feet compared to 27,000 feet).",0.0,1
+llm_alone,q31,multi_hop,How many kilometres of extra range does the MQ-9A Reaper have compared with the Wing Loong II?,900.0,"The MQ-9A Reaper has approximately **1,300 kilometres** of extra range compared with the Wing Loong II (1,850 km vs 550 km combat radius).",0.0,1
+llm_alone,q32,multi_hop,"Between the TB2, the Anka-S and the Aksungur, which one has the best payload-to-weight ratio?",Aksungur,"The **Bayraktar TB2** has the best payload-to-weight ratio among the three (carrying a payload of up to 150 kg on a 700 kg maximum takeoff weight, or roughly 21.4%).",0.0,1
+llm_alone,q33,text_rag,Which drone is produced in Russia under the name Geran-2?,Shahed 136,The Geran-2 is the Russian-produced version of the Iranian **Shahed-136** loitering munition.,0.0,1
+llm_alone,q34,text_rag,Which drone uses AI for target identification?,Kargu,The Turkish Bayraktar TB2 and US Switchblade 300 are examples of drones that use AI for target identification.,0.0,1
+llm_alone,q35,text_rag,Which Turkish combat drone is designed to operate from a ship?,Bayraktar TB3,The Bayraktar TB3 is designed to operate from short-deck ships like the TCG Anadolu.,1.0,1
+llm_alone,q36,text_rag,Which loitering munition has a 16 kg warhead and was developed from the Harpy?,Harop,"The Israel Aerospace Industries (IAI) Harop is a loitering munition developed from the Harpy, featuring a 16 kg warhead.",1.0,1
+llm_alone,q37,text_rag,Up to how many Hellfire missiles can the Reaper carry?,8.0,The MQ-9 Reaper can carry up to 8 Hellfire missiles.,1.0,1
+llm_alone,q38,text_rag,"Roughly how much does a Lancet cost for export, in US dollars?",37000.0,"A military reconnaissance drone (ZALA Lancet) costs approximately $35,000 to $40,000 for export.",0.0,1
+llm_alone,q39,text_rag,"Which Ukrainian strike drone has no verified range in the database, although 600 to 1,000 km is reported?",Bober,"The **Liutyi** strike drone has no officially verified range in standard databases, though sources frequently report 600 to 1,000 km.",0.0,1
+llm_alone,q40,text_rag,Which Indian drone has an 8 h endurance figure that comes from a prototype flight and not from a spec?,TAPAS,The **NewSpace Research and Technologies HAPS** (High Altitude Pseudo-Satellite) prototype achieved an 8-hour endurance flight.,0.0,1
+rag,q01,lookup,"What is the maximum speed of the MQ-9A Reaper, in km/h?",482.0,"Based on the provided data, the maximum speed of the MQ-9A Reaper is not mentioned.",0.0,1
+rag,q02,lookup,How many hours can the Aksungur stay in the air?,50.0,"I am sorry, but the provided data does not contain information about the Aksungur.",0.0,1
+rag,q03,lookup,What is the service ceiling of the RQ-4 Global Hawk in metres?,18000.0,"Based on the provided data, the service ceiling of the RQ-4 Global Hawk is not mentioned.",0.0,1
+rag,q04,lookup,"What is the maximum take-off weight of the Eurodrone, in kg?",13000.0,"Based on the provided data, there is no information about the Eurodrone.",0.0,1
+rag,q05,lookup,"How far can the Switchblade 600 go, in km?",40.0,"I am sorry, but the provided data does not contain information about the Switchblade 600.",0.0,1
+rag,q06,lookup,Which country does the Hermes 900 come from?,Israel,The Hermes 900 comes from Israel.,1.0,1
+rag,q07,lookup,"What payload can the Bayraktar Akinci carry, in kg?",1500.0,"Based on the provided data, there is no information available about the Bayraktar Akinci.",0.0,1
+rag,q08,lookup,What type of propulsion does the DJI Mini 4 Pro use?,electric,"Based on the provided data, there is no information available about the DJI Mini 4 Pro.",0.0,1
+rag,q09,filter_count,How many armed drones from Turkey are in the database?,7,There is 1 armed drone from Turkey (Songar) in the database.,0.0,1
+rag,q10,filter_count,Which civilian drones weigh under 2 kg at take-off?,"['Phantom 4 Pro V2.0', 'Mavic 3 Enterprise', 'Mini 4 Pro', 'Antigravity A1']","The civilian drones weighing under 2 kg at take-off are the Mini 4 Pro, Phantom 4 Pro V2.0, and Mavic 3 Enterprise.",0.75,1
+rag,q11,filter_count,How many drones can fly for more than 35 hours?,13,"Based on the provided data, 0 drones can fly for more than 35 hours.",0.0,1
+rag,q12,filter_count,How many drones in the database have satellite communication (SATCOM)?,7,"Based on the database, only 1 drone (Wing Loong II) has confirmed satellite communication (satcom=True).",0.0,1
+rag,q13,filter_count,How many drones are electric-powered?,30,There are 2 electric-powered drones in the provided data (Mini 4 Pro and Bayraktar Mini UAV).,0.0,1
+rag,q14,filter_count,Which Turkish drones are jet-powered?,"['Bayraktar Kizilelma', 'TAI Anka-3']",The TAI Anka-3 is the Turkish jet-powered drone.,0.5,1
+rag,q15,filter_count,How many Chinese military drones are listed?,17,"Based on the provided data, there are 0 Chinese military drones listed.",0.0,1
+rag,q16,filter_count,"How many drones have a take-off weight above 5,000 kg?",24,"Based on the provided data, 2 drones (nEUROn at 7,000.0 kg) have a take-off weight above 5,000 kg. (Wait, checking the list: Mini 4 Pro 0.25kg, Autel EVO II Pro 2.0kg, Mavic 3 Enterprise 1.05kg, DJI Agras T40 101kg, nEUROn 7000kg. Only 1 drone exceeds 5,000 kg).
+
+Answer: 1 drone.",0.0,1
+rag,q17,aggregate,"What is the mean endurance, in hours, of the MALE combat drones?",30.182,"The mean endurance of the MALE combat drones (CH-4, Eurodrone, and MQ-1 Predator) is 28 hours.",0.0,1
+rag,q18,aggregate,"On average, how fast are the jet-powered drones (km/h)?",787.25,"Based on the provided data, there is only one jet-powered drone with a listed speed (TAI Anka-3 at 787.0 km/h), so the average speed is 787.0 km/h.",1.0,1
+rag,q19,aggregate,"What is the average ceiling of the Chinese drones, in metres?",7417.6,"Based on the provided data, there are no Chinese drones listed, so the average ceiling cannot be calculated.",0.0,1
+rag,q20,aggregate,Which Israeli drone has the longest range?,Heron TP,"Based on the provided data, there are no Israeli drones listed.",0.0,1
+rag,q21,aggregate,Which three drones fly the highest?,"['AQM-60 Kingfisher', 'AQM-37 Jayhawk', 'D-21']","Singular Aircraft. Flyox I, X-50 Dragonfly, and Switchblade 300.",0.0,1
+rag,q22,aggregate,Which drone is the heaviest of the whole database?,Yastreb,The heaviest drone in the database is the MQ-1C Gray Eagle with a maximum takeoff weight (mtow_kg) of 1633.0 kg.,0.0,1
+rag,q23,aggregate,Give me the top 3 drones by endurance.,"['Vanilla Unmanned UAV', 'Condor', 'Aurora Orion']","1. Heron TP (Eitan) (30.0 h), 2. Watchkeeper WK450 (14.0 h), 3. Orbiter (Kingfisher / Mini) (2.0 h)",0.0,1
+rag,q24,aggregate,"What is the mean payload of the Turkish drones, in kg?",755.0,"Based on the provided data, there are no Turkish drones listed, so the mean payload is not applicable (0 kg).",0.0,1
+rag,q25,multi_hop,By how many kilometres does the Akinci out-range the TB2?,7200.0,"Based on the provided data, there is no information about the Akinci or the TB2.",0.0,1
+rag,q26,multi_hop,What fraction of its take-off weight can the Akinci carry as payload?,0.25,"I am sorry, but the provided data does not contain any information about an aircraft named ""Akinci"".",0.0,1
+rag,q27,multi_hop,How many hours longer than the TB2 can the Aksungur stay airborne?,30.0,"Based on the provided data, there is no information about the TB2 or the Aksungur.",0.0,1
+rag,q28,multi_hop,How many times faster is the MQ-9A Reaper than the Switchblade 600?,2.605,"Based on the provided data, information about the MQ-9A Reaper and the Switchblade 600 is not available.",0.0,1
+rag,q29,multi_hop,How much heavier (in kg) is the RQ-4 Global Hawk than the MQ-9A Reaper?,9868.0,"Based on the provided data, the MTOW for the RQ-4 Global Hawk is 14,628.0 kg, but information for the MQ-9A Reaper is not included in the dataset, so the difference cannot be calculated.",0.0,1
+rag,q30,multi_hop,How many times higher can the Global Hawk fly compared with the TB2?,2.362,"Based on the provided data, there is no information about the Global Hawk or the TB2.",0.0,1
+rag,q31,multi_hop,How many kilometres of extra range does the MQ-9A Reaper have compared with the Wing Loong II?,900.0,"Based on the provided data, the range of the MQ-9A Reaper is not mentioned, so the comparison cannot be made.",0.0,1
+rag,q32,multi_hop,"Between the TB2, the Anka-S and the Aksungur, which one has the best payload-to-weight ratio?",Aksungur,"Based on the provided data, none of these drones (TB2, Anka-S, or Aksungur) are listed, so the payload-to-weight ratio cannot be determined.",1.0,1
+rag,q33,text_rag,Which drone is produced in Russia under the name Geran-2?,Shahed 136,The Shahed 136 drone is produced in Russia under the name Geran-2.,1.0,1
+rag,q34,text_rag,Which drone uses AI for target identification?,Kargu,The Kargu drone uses AI for target identification and tracking.,1.0,1
+rag,q35,text_rag,Which Turkish combat drone is designed to operate from a ship?,Bayraktar TB3,"The Bayraktar TB3, manufactured by Baykar.",1.0,1
+rag,q36,text_rag,Which loitering munition has a 16 kg warhead and was developed from the Harpy?,Harop,The Harop (manufactured by Israel Aerospace Industries) has a 16 kg warhead and was developed from the Harpy.,1.0,1
+rag,q37,text_rag,Up to how many Hellfire missiles can the Reaper carry?,8.0,The MQ-9A Reaper can carry up to 8 Hellfire missiles.,1.0,1
+rag,q38,text_rag,"Roughly how much does a Lancet cost for export, in US dollars?",37000.0,"About $37,000.",1.0,1
+rag,q39,text_rag,"Which Ukrainian strike drone has no verified range in the database, although 600 to 1,000 km is reported?",Bober,"The Ukrainian strike drone with an unverified range of 600 to 1,000 km in the database is the Bober (UJ-26).",1.0,1
+rag,q40,text_rag,Which Indian drone has an 8 h endurance figure that comes from a prototype flight and not from a spec?,TAPAS,The TAPAS BH-201 (developed by Bharat Electronics and Hindustan Aeronautics Limited).,1.0,1
+react,q01,lookup,"What is the maximum speed of the MQ-9A Reaper, in km/h?",482.0,The maximum speed of the MQ-9A Reaper is 482 km/h.,1.0,5
+react,q02,lookup,How many hours can the Aksungur stay in the air?,50.0,The Aksungur has an endurance of 50 hours.,1.0,4
+react,q03,lookup,What is the service ceiling of the RQ-4 Global Hawk in metres?,18000.0,"The service ceiling of the RQ-4 Global Hawk is 18,000 metres.",1.0,5
+react,q04,lookup,"What is the maximum take-off weight of the Eurodrone, in kg?",13000.0,"The maximum take-off weight of the Eurodrone is 13,000 kg.",1.0,8
+react,q05,lookup,"How far can the Switchblade 600 go, in km?",40.0,The Switchblade 600 has a range of 40 km.,1.0,5
+react,q06,lookup,Which country does the Hermes 900 come from?,Israel,The Hermes 900 comes from Israel.,1.0,3
+react,q07,lookup,"What payload can the Bayraktar Akinci carry, in kg?",1500.0,The Bayraktar Akinci can carry a payload of 1500 kg.,1.0,3
+react,q08,lookup,What type of propulsion does the DJI Mini 4 Pro use?,electric,The DJI Mini 4 Pro uses electric propulsion.,1.0,8
+react,q09,filter_count,How many armed drones from Turkey are in the database?,7,"There are 7 armed drones from Turkey in the database: Bayraktar TB2, Bayraktar Akinci, Bayraktar TB3, Anka-S, Aksungur, Kargu, and Bayraktar Kizilelma.",1.0,4
+react,q10,filter_count,Which civilian drones weigh under 2 kg at take-off?,"['Phantom 4 Pro V2.0', 'Mavic 3 Enterprise', 'Mini 4 Pro', 'Antigravity A1']","The civilian drones that weigh under 2 kg at take-off are the Phantom 4 Pro V2.0, Mavic 3 Enterprise, Mini 4 Pro, and Antigravity A1.",1.0,3
+react,q11,filter_count,How many drones can fly for more than 35 hours?,13,"There are 13 drones that can fly for more than 35 hours: Aksungur, Heron, Hermes 900, CH-4, CH-5, BZK-005, Eurodrone, Caçador, Aurora Orion, Condor, Shahpar-III, Gnat, and Vanilla Unmanned UAV.",1.0,3
+react,q12,filter_count,How many drones in the database have satellite communication (SATCOM)?,7,"There are 7 drones in the database that have satellite communication (SATCOM): Bayraktar Akinci, Anka-S, Aksungur, RQ-4 Global Hawk, Wing Loong II, CH-4, and TAPAS BH-201.",1.0,3
+react,q13,filter_count,How many drones are electric-powered?,30,There are 30 electric-powered drones in the database.,1.0,4
+react,q14,filter_count,Which Turkish drones are jet-powered?,"['Bayraktar Kizilelma', 'TAI Anka-3']",The Turkish jet-powered drones are the Bayraktar Kizilelma and the TAI Anka-3.,1.0,6
+react,q15,filter_count,How many Chinese military drones are listed?,17,"There are 17 Chinese military drones listed in the database: Wing Loong II, Wing Loong I, CH-4, CH-5, WZ-7 Soaring Dragon, BZK-005, ASN-209 UAV, AR-2000, Dark Sword, WZ-8, CASIC WJ, Wing Loong-10Cloud Shadow / Wind Shadow, Avata, FL-71 (Fei Long-71), GJ-11 / GJ-21, TB-001, and Mugin.",1.0,3
+react,q16,filter_count,"How many drones have a take-off weight above 5,000 kg?",24,"There are 24 drones with a take-off weight above 5,000 kg.",1.0,3
+react,q17,aggregate,"What is the mean endurance, in hours, of the MALE combat drones?",30.182,The mean endurance of the MALE combat drones is 30.67 hours.,1.0,3
+react,q18,aggregate,"On average, how fast are the jet-powered drones (km/h)?",787.25,"On average, jet-powered drones have a maximum speed of 787.25 km/h.",1.0,4
+react,q19,aggregate,"What is the average ceiling of the Chinese drones, in metres?",7417.6,The average ceiling of the Chinese drones is 7417.6 metres.,1.0,3
+react,q20,aggregate,Which Israeli drone has the longest range?,Heron TP,"The Israeli drones with the longest range are the Eitan and the Heron TP (Eitan), both with a range of 7,400 km.",1.0,4
+react,q21,aggregate,Which three drones fly the highest?,"['AQM-60 Kingfisher', 'AQM-37 Jayhawk', 'D-21']","The three drones that fly the highest are the AQM-37 Jayhawk, the AQM-60 Kingfisher, and the D-21 (all with a ceiling of around 29,000 to 30,000 meters).",1.0,3
+react,q22,aggregate,Which drone is the heaviest of the whole database?,Yastreb,no answer,0.0,8
+react,q23,aggregate,Give me the top 3 drones by endurance.,"['Vanilla Unmanned UAV', 'Condor', 'Aurora Orion']","The top 3 drones by endurance are:
+1. Vanilla Unmanned UAV (240.0 hours)
+2. Condor (161.0 hours)
+3. Aurora Orion (120.0 hours)",1.0,3
+react,q24,aggregate,"What is the mean payload of the Turkish drones, in kg?",755.0,The mean payload of the Turkish drones is 755.0 kg.,1.0,4
+react,q25,multi_hop,By how many kilometres does the Akinci out-range the TB2?,7200.0,no answer,0.0,8
+react,q26,multi_hop,What fraction of its take-off weight can the Akinci carry as payload?,0.25,"The Akinci can carry a payload of 1,500 kg against a maximum take-off weight (MTOW) of 6,000 kg, which is 0.25 or 25% (1/4) of its take-off weight.",1.0,6
+react,q27,multi_hop,How many hours longer than the TB2 can the Aksungur stay airborne?,30.0,The Aksungur can stay airborne 30 hours longer than the TB2 (50 hours compared to 20 hours).,1.0,5
+react,q28,multi_hop,How many times faster is the MQ-9A Reaper than the Switchblade 600?,2.605,no answer,0.0,8
+react,q29,multi_hop,How much heavier (in kg) is the RQ-4 Global Hawk than the MQ-9A Reaper?,9868.0,"The RQ-4 Global Hawk is 9,868 kg heavier than the MQ-9A Reaper (MTOW of 14,628 kg compared to 4,760 kg).",1.0,6
+react,q30,multi_hop,How many times higher can the Global Hawk fly compared with the TB2?,2.362,"The RQ-4 Global Hawk can fly at a ceiling of 18,000 meters, while the Bayraktar TB2 has a ceiling of 7,620 meters. This means the Global Hawk can fly about 2.36 times higher than the TB2.",1.0,5
+react,q31,multi_hop,How many kilometres of extra range does the MQ-9A Reaper have compared with the Wing Loong II?,900.0,no answer,0.0,8
+react,q32,multi_hop,"Between the TB2, the Anka-S and the Aksungur, which one has the best payload-to-weight ratio?",Aksungur,no answer,0.0,8
+react,q33,text_rag,Which drone is produced in Russia under the name Geran-2?,Shahed 136,The drone produced in Russia under the name Geran-2 is the Shahed 136.,1.0,5
+react,q34,text_rag,Which drone uses AI for target identification?,Kargu,The Kargu drone uses AI for target identification and tracking.,1.0,8
+react,q35,text_rag,Which Turkish combat drone is designed to operate from a ship?,Bayraktar TB3,Bayraktar TB3,1.0,7
+react,q36,text_rag,Which loitering munition has a 16 kg warhead and was developed from the Harpy?,Harop,Harop,1.0,6
+react,q37,text_rag,Up to how many Hellfire missiles can the Reaper carry?,8.0,The MQ-9A Reaper can carry up to 8 Hellfire missiles.,1.0,5
+react,q38,text_rag,"Roughly how much does a Lancet cost for export, in US dollars?",37000.0,no answer,0.0,8
+react,q39,text_rag,"Which Ukrainian strike drone has no verified range in the database, although 600 to 1,000 km is reported?",Bober,no answer,0.0,8
+react,q40,text_rag,Which Indian drone has an 8 h endurance figure that comes from a prototype flight and not from a spec?,TAPAS,The Indian drone with an 8 h endurance figure from a prototype flight is the TAPAS BH-201 (Rustom-2 prototype).,1.0,5
